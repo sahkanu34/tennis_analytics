@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+venv/
+.venv/
+env/
+
+# Models & weights (large files — share via Google Drive instead)
+*.pt
+*.pth
+*.onnx
+models/*/weights/
+models/*/
+
+# Output videos (large — share via Google Drive or demo link)
+output/*.mp4
+output/*.avi
+
+# Keep output JSON/CSV in repo
+!output/*.json
+!output/*.csv
+!output/.gitkeep
+
+# Data / videos
+data/samples/*.mp4
+data/samples/*.avi
+data/frames_to_label/
+
+# YOLOv8 run artifacts
+runs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db

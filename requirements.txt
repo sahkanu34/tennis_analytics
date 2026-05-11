@@ -1,0 +1,21 @@
+# Padel Match Analyzer — Python dependencies
+# Install with: pip install -r requirements.txt
+
+# Core computer vision
+ultralytics>=8.0.0        # YOLOv8 (includes torch, torchvision)
+opencv-python>=4.8.0      # Video I/O and drawing
+
+# Data handling
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Progress bar
+tqdm>=4.66.0
+
+# Optional: visualization / notebooks
+matplotlib>=3.7.0
+Pillow>=10.0.0
+
+# Optional: GPU acceleration (uncomment if you have CUDA)
+# torch>=2.0.0+cu118
+# torchvision>=0.15.0+cu118

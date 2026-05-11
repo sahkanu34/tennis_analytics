@@ -1,0 +1,5 @@
+frame_idx,timestamp_sec,shot_type,confidence,player_id,ball_x,ball_y,ball_speed,direction_vx,direction_vy
+7397,246.567,backhand,0.7,1,659,499,16.34,-0.33,-16.33
+7587,252.9,forehand,0.7,2,1100,670,31.35,22.33,22.0
+8013,267.1,backhand,0.7,1,826,594,18.93,17.0,-8.33
+8075,269.167,backhand,0.7,1,851,640,93.42,18.0,91.67

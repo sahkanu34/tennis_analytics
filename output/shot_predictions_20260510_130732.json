@@ -1,0 +1,93 @@
+{
+  "metadata": {
+    "generated_at": "2026-05-10T13:07:32.129316",
+    "video_info": {
+      "source": "input_sample_video.mp4",
+      "width": 1920,
+      "height": 1080,
+      "fps": 25.0,
+      "total_frames": 8125,
+      "duration_sec": 325.0
+    },
+    "model": "YOLOv8 + Rule-based Classifier"
+  },
+  "analytics": {
+    "total_shots": 4,
+    "shot_counts": {
+      "forehand": 1,
+      "backhand": 3,
+      "serve_smash": 0
+    },
+    "shot_percentages": {
+      "forehand": 25.0,
+      "backhand": 75.0,
+      "serve_smash": 0.0
+    }
+  },
+  "shots": [
+    {
+      "frame": 7397,
+      "timestamp_sec": 246.567,
+      "shot_type": "backhand",
+      "confidence": 0.7,
+      "player": 1,
+      "ball_position": {
+        "x": 659,
+        "y": 499
+      },
+      "ball_speed_px_per_frame": 16.34,
+      "ball_direction": {
+        "vx": -0.33,
+        "vy": -16.33
+      }
+    },
+    {
+      "frame": 7587,
+      "timestamp_sec": 252.9,
+      "shot_type": "forehand",
+      "confidence": 0.7,
+      "player": 2,
+      "ball_position": {
+        "x": 1100,
+        "y": 670
+      },
+      "ball_speed_px_per_frame": 31.35,
+      "ball_direction": {
+        "vx": 22.33,
+        "vy": 22.0
+      }
+    },
+    {
+      "frame": 8013,
+      "timestamp_sec": 267.1,
+      "shot_type": "backhand",
+      "confidence": 0.7,
+      "player": 1,
+      "ball_position": {
+        "x": 826,
+        "y": 594
+      },
+      "ball_speed_px_per_frame": 18.93,
+      "ball_direction": {
+        "vx": 17.0,
+        "vy": -8.33
+      }
+    },
+    {
+      "frame": 8075,
+      "timestamp_sec": 269.167,
+      "shot_type": "backhand",
+      "confidence": 0.7,
+      "player": 1,
+      "ball_position": {
+        "x": 851,
+        "y": 640
+      },
+      "ball_speed_px_per_frame": 93.42,
+      "ball_direction": {
+        "vx": 18.0,
+        "vy": 91.67
+      }
+    }
+  ]
+}

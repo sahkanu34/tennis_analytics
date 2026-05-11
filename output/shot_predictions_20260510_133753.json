@@ -1,0 +1,1597 @@
+{
+  "metadata": {
+    "generated_at": "2026-05-10T13:37:53.915953",
+    "video_info": {
+      "source": "infernce_sample_video.mp4",
+      "width": 1920,
+      "height": 1080,
+      "fps": 25.0,
+      "total_frames": 2175,
+      "duration_sec": 87.0
+    },
+    "model": "YOLOv8 + Rule-based Classifier"
+  },
+  "analytics": {
+    "total_shots": 98,
+    "shot_counts": {
+      "forehand": 44,
+      "backhand": 54,
+      "serve_smash": 0
+    },
+    "shot_percentages": {
+      "forehand": 44.9,
+      "backhand": 55.1,
+      "serve_smash": 0.0
+    }
+  },
+  "shots": [
+    {
+      "frame": 5,
+      "timestamp_sec": 0.167,
+      "shot_type": "backhand",
+      "confidence": 0.72,
+      "player": 1,
+      "ball_position": {
+        "x": 313,
+        "y": 672
+      },
+      "ball_speed_px_per_frame": 10.42,
+      "ball_direction": {
+        "vx": -10.33,
+        "vy": 1.33
+      }
+    },
+    {
+      "frame": 62,
+      "timestamp_sec": 2.067,
+      "shot_type": "forehand",
+      "confidence": 0.58,
+      "player": 2,
+      "ball_position": {
+        "x": null,
+        "y": null
+      },
+      "ball_speed_px_per_frame": 366.7,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": 0.0
+      }
+    },
+    {
+      "frame": 83,
+      "timestamp_sec": 2.767,
+      "shot_type": "backhand",
+      "confidence": 0.58,
+      "player": 2,
+      "ball_position": {
+        "x": 1418,
+        "y": 652
+      },
+      "ball_speed_px_per_frame": 403.48,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": 0.6
+      }
+    },
+    {
+      "frame": 110,
+      "timestamp_sec": 3.667,
+      "shot_type": "forehand",
+      "confidence": 0.58,
+      "player": 2,
+      "ball_position": {
+        "x": null,
+        "y": null
+      },
+      "ball_speed_px_per_frame": 360.27,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": 0.0
+      }
+    },
+    {
+      "frame": 133,
+      "timestamp_sec": 4.433,
+      "shot_type": "forehand",
+      "confidence": 0.58,
+      "player": 2,
+      "ball_position": {
+        "x": null,
+        "y": null
+      },
+      "ball_speed_px_per_frame": 364.47,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": 0.0
+      }
+    },
+    {
+      "frame": 156,
+      "timestamp_sec": 5.2,
+      "shot_type": "forehand",
+      "confidence": 0.58,
+      "player": 2,
+      "ball_position": {
+        "x": null,
+        "y": null
+      },
+      "ball_speed_px_per_frame": 345.0,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": 0.0
+      }
+    },
+    {
+      "frame": 174,
+      "timestamp_sec": 5.8,
+      "shot_type": "backhand",
+      "confidence": 0.58,
+      "player": 2,
+      "ball_position": {
+        "x": 423,
+        "y": 761
+      },
+      "ball_speed_px_per_frame": 295.53,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": -4.0
+      }
+    },
+    {
+      "frame": 192,
+      "timestamp_sec": 6.4,
+      "shot_type": "backhand",
+      "confidence": 0.72,
+      "player": 1,
+      "ball_position": {
+        "x": 611,
+        "y": 604
+      },
+      "ball_speed_px_per_frame": 14.3,
+      "ball_direction": {
+        "vx": 10.5,
+        "vy": -9.71
+      }
+    },
+    {
+      "frame": 210,
+      "timestamp_sec": 7.0,
+      "shot_type": "backhand",
+      "confidence": 0.58,
+      "player": 1,
+      "ball_position": {
+        "x": 736,
+        "y": 500
+      },
+      "ball_speed_px_per_frame": 409.4,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": -4.86
+      }
+    },
+    {
+      "frame": 228,
+      "timestamp_sec": 7.6,
+      "shot_type": "backhand",
+      "confidence": 0.72,
+      "player": 1,
+      "ball_position": {
+        "x": 715,
+        "y": 475
+      },
+      "ball_speed_px_per_frame": 3.42,
+      "ball_direction": {
+        "vx": -3.07,
+        "vy": -1.5
+      }
+    },
+    {
+      "frame": 252,
+      "timestamp_sec": 8.4,
+      "shot_type": "backhand",
+      "confidence": 0.72,
+      "player": 1,
+      "ball_position": {
+        "x": 755,
+        "y": 459
+      },
+      "ball_speed_px_per_frame": 3.35,
+      "ball_direction": {
+        "vx": 3.21,
+        "vy": -0.93
+      }
+    },
+    {
+      "frame": 282,
+      "timestamp_sec": 9.4,
+      "shot_type": "backhand",
+      "confidence": 0.58,
+      "player": 2,
+      "ball_position": {
+        "x": 862,
+        "y": 417
+      },
+      "ball_speed_px_per_frame": 108.9,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": -1.57
+      }
+    },
+    {
+      "frame": 300,
+      "timestamp_sec": 10.0,
+      "shot_type": "backhand",
+      "confidence": 0.72,
+      "player": 1,
+      "ball_position": {
+        "x": 854,
+        "y": 427
+      },
+      "ball_speed_px_per_frame": 8.65,
+      "ball_direction": {
+        "vx": -7.67,
+        "vy": 4.0
+      }
+    },
+    {
+      "frame": 318,
+      "timestamp_sec": 10.6,
+      "shot_type": "backhand",
+      "confidence": 0.58,
+      "player": 2,
+      "ball_position": {
+        "x": 788,
+        "y": 461
+      },
+      "ball_speed_px_per_frame": 181.56,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": 1.93
+      }
+    },
+    {
+      "frame": 338,
+      "timestamp_sec": 11.267,
+      "shot_type": "backhand",
+      "confidence": 0.58,
+      "player": 2,
+      "ball_position": {
+        "x": 679,
+        "y": 528
+      },
+      "ball_speed_px_per_frame": 414.94,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": 3.36
+      }
+    },
+    {
+      "frame": 356,
+      "timestamp_sec": 11.867,
+      "shot_type": "backhand",
+      "confidence": 0.58,
+      "player": 1,
+      "ball_position": {
+        "x": 593,
+        "y": 587
+      },
+      "ball_speed_px_per_frame": 264.35,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": 3.83
+      }
+    },
+    {
+      "frame": 375,
+      "timestamp_sec": 12.5,
+      "shot_type": "backhand",
+      "confidence": 0.58,
+      "player": 1,
+      "ball_position": {
+        "x": 504,
+        "y": 672
+      },
+      "ball_speed_px_per_frame": 590.58,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": 4.29
+      }
+    },
+    {
+      "frame": 398,
+      "timestamp_sec": 13.267,
+      "shot_type": "backhand",
+      "confidence": 0.58,
+      "player": 2,
+      "ball_position": {
+        "x": 445,
+        "y": 761
+      },
+      "ball_speed_px_per_frame": 8.9,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": 3.21
+      }
+    },
+    {
+      "frame": 420,
+      "timestamp_sec": 14.0,
+      "shot_type": "backhand",
+      "confidence": 0.58,
+      "player": 2,
+      "ball_position": {
+        "x": 376,
+        "y": 767
+      },
+      "ball_speed_px_per_frame": 741.32,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": -0.22
+      }
+    },
+    {
+      "frame": 438,
+      "timestamp_sec": 14.6,
+      "shot_type": "backhand",
+      "confidence": 0.58,
+      "player": 2,
+      "ball_position": {
+        "x": 393,
+        "y": 758
+      },
+      "ball_speed_px_per_frame": 18.69,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": -1.67
+      }
+    },
+    {
+      "frame": 458,
+      "timestamp_sec": 15.267,
+      "shot_type": "backhand",
+      "confidence": 0.58,
+      "player": 1,
+      "ball_position": {
+        "x": 420,
+        "y": 702
+      },
+      "ball_speed_px_per_frame": 417.24,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": -3.07
+      }
+    },
+    {
+      "frame": 478,
+      "timestamp_sec": 15.933,
+      "shot_type": "forehand",
+      "confidence": 0.72,
+      "player": 1,
+      "ball_position": {
+        "x": 448,
+        "y": 657
+      },
+      "ball_speed_px_per_frame": 3.06,
+      "ball_direction": {
+        "vx": 1.86,
+        "vy": -2.43
+      }
+    },
+    {
+      "frame": 509,
+      "timestamp_sec": 16.967,
+      "shot_type": "backhand",
+      "confidence": 0.58,
+      "player": 1,
+      "ball_position": {
+        "x": 440,
+        "y": 627
+      },
+      "ball_speed_px_per_frame": 298.8,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": -0.5
+      }
+    },
+    {
+      "frame": 528,
+      "timestamp_sec": 17.6,
+      "shot_type": "forehand",
+      "confidence": 0.58,
+      "player": 1,
+      "ball_position": {
+        "x": 445,
+        "y": 640
+      },
+      "ball_speed_px_per_frame": 302.35,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": 0.57
+      }
+    },
+    {
+      "frame": 550,
+      "timestamp_sec": 18.333,
+      "shot_type": "backhand",
+      "confidence": 0.58,
+      "player": 1,
+      "ball_position": {
+        "x": 411,
+        "y": 636
+      },
+      "ball_speed_px_per_frame": 51.3,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": -0.43
+      }
+    },
+    {
+      "frame": 568,
+      "timestamp_sec": 18.933,
+      "shot_type": "forehand",
+      "confidence": 0.58,
+      "player": 1,
+      "ball_position": {
+        "x": 443,
+        "y": 632
+      },
+      "ball_speed_px_per_frame": 48.27,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": -0.21
+      }
+    },
+    {
+      "frame": 589,
+      "timestamp_sec": 19.633,
+      "shot_type": "forehand",
+      "confidence": 0.58,
+      "player": 1,
+      "ball_position": {
+        "x": 467,
+        "y": 617
+      },
+      "ball_speed_px_per_frame": 58.8,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": -0.64
+      }
+    },
+    {
+      "frame": 609,
+      "timestamp_sec": 20.3,
+      "shot_type": "backhand",
+      "confidence": 0.72,
+      "player": 2,
+      "ball_position": {
+        "x": 1478,
+        "y": 683
+      },
+      "ball_speed_px_per_frame": 142.41,
+      "ball_direction": {
+        "vx": 142.0,
+        "vy": 10.86
+      }
+    },
+    {
+      "frame": 627,
+      "timestamp_sec": 20.9,
+      "shot_type": "forehand",
+      "confidence": 0.72,
+      "player": 1,
+      "ball_position": {
+        "x": 472,
+        "y": 627
+      },
+      "ball_speed_px_per_frame": 83.23,
+      "ball_direction": {
+        "vx": -83.08,
+        "vy": -4.92
+      }
+    },
+    {
+      "frame": 645,
+      "timestamp_sec": 21.5,
+      "shot_type": "forehand",
+      "confidence": 0.72,
+      "player": 1,
+      "ball_position": {
+        "x": 499,
+        "y": 671
+      },
+      "ball_speed_px_per_frame": 3.18,
+      "ball_direction": {
+        "vx": 2.29,
+        "vy": 2.21
+      }
+    },
+    {
+      "frame": 687,
+      "timestamp_sec": 22.9,
+      "shot_type": "backhand",
+      "confidence": 0.58,
+      "player": 1,
+      "ball_position": {
+        "x": 478,
+        "y": 677
+      },
+      "ball_speed_px_per_frame": 638.28,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": -1.0
+      }
+    },
+    {
+      "frame": 708,
+      "timestamp_sec": 23.6,
+      "shot_type": "backhand",
+      "confidence": 0.58,
+      "player": 1,
+      "ball_position": {
+        "x": 523,
+        "y": 681
+      },
+      "ball_speed_px_per_frame": 377.26,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": -0.8
+      }
+    },
+    {
+      "frame": 733,
+      "timestamp_sec": 24.433,
+      "shot_type": "forehand",
+      "confidence": 0.58,
+      "player": 2,
+      "ball_position": {
+        "x": null,
+        "y": null
+      },
+      "ball_speed_px_per_frame": 11.05,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": 0.0
+      }
+    },
+    {
+      "frame": 751,
+      "timestamp_sec": 25.033,
+      "shot_type": "backhand",
+      "confidence": 0.58,
+      "player": 2,
+      "ball_position": {
+        "x": 469,
+        "y": 665
+      },
+      "ball_speed_px_per_frame": 632.65,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": 0.0
+      }
+    },
+    {
+      "frame": 772,
+      "timestamp_sec": 25.733,
+      "shot_type": "forehand",
+      "confidence": 0.58,
+      "player": 1,
+      "ball_position": {
+        "x": 516,
+        "y": 663
+      },
+      "ball_speed_px_per_frame": 623.71,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": -0.29
+      }
+    },
+    {
+      "frame": 790,
+      "timestamp_sec": 26.333,
+      "shot_type": "backhand",
+      "confidence": 0.72,
+      "player": 1,
+      "ball_position": {
+        "x": 385,
+        "y": 609
+      },
+      "ball_speed_px_per_frame": 11.8,
+      "ball_direction": {
+        "vx": -10.92,
+        "vy": -4.46
+      }
+    },
+    {
+      "frame": 808,
+      "timestamp_sec": 26.933,
+      "shot_type": "forehand",
+      "confidence": 0.58,
+      "player": 1,
+      "ball_position": {
+        "x": null,
+        "y": null
+      },
+      "ball_speed_px_per_frame": 661.08,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": 0.0
+      }
+    },
+    {
+      "frame": 829,
+      "timestamp_sec": 27.633,
+      "shot_type": "forehand",
+      "confidence": 0.58,
+      "player": 1,
+      "ball_position": {
+        "x": 1252,
+        "y": 447
+      },
+      "ball_speed_px_per_frame": 253.3,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": -2.45
+      }
+    },
+    {
+      "frame": 847,
+      "timestamp_sec": 28.233,
+      "shot_type": "backhand",
+      "confidence": 0.72,
+      "player": 1,
+      "ball_position": {
+        "x": 738,
+        "y": 383
+      },
+      "ball_speed_px_per_frame": 11.29,
+      "ball_direction": {
+        "vx": 11.29,
+        "vy": 0.43
+      }
+    },
+    {
+      "frame": 865,
+      "timestamp_sec": 28.833,
+      "shot_type": "backhand",
+      "confidence": 0.72,
+      "player": 1,
+      "ball_position": {
+        "x": 712,
+        "y": 436
+      },
+      "ball_speed_px_per_frame": 5.85,
+      "ball_direction": {
+        "vx": -4.18,
+        "vy": 4.09
+      }
+    },
+    {
+      "frame": 883,
+      "timestamp_sec": 29.433,
+      "shot_type": "backhand",
+      "confidence": 0.58,
+      "player": 1,
+      "ball_position": {
+        "x": 649,
+        "y": 542
+      },
+      "ball_speed_px_per_frame": 10.57,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": 5.14
+      }
+    },
+    {
+      "frame": 901,
+      "timestamp_sec": 30.033,
+      "shot_type": "backhand",
+      "confidence": 0.72,
+      "player": 1,
+      "ball_position": {
+        "x": 635,
+        "y": 466
+      },
+      "ball_speed_px_per_frame": 7.18,
+      "ball_direction": {
+        "vx": 0.09,
+        "vy": -7.18
+      }
+    },
+    {
+      "frame": 919,
+      "timestamp_sec": 30.633,
+      "shot_type": "backhand",
+      "confidence": 0.58,
+      "player": 2,
+      "ball_position": {
+        "x": 678,
+        "y": 477
+      },
+      "ball_speed_px_per_frame": 46.65,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": 2.0
+      }
+    },
+    {
+      "frame": 937,
+      "timestamp_sec": 31.233,
+      "shot_type": "backhand",
+      "confidence": 0.72,
+      "player": 1,
+      "ball_position": {
+        "x": 693,
+        "y": 703
+      },
+      "ball_speed_px_per_frame": 15.45,
+      "ball_direction": {
+        "vx": 1.08,
+        "vy": 15.42
+      }
+    },
+    {
+      "frame": 955,
+      "timestamp_sec": 31.833,
+      "shot_type": "forehand",
+      "confidence": 0.72,
+      "player": 1,
+      "ball_position": {
+        "x": 491,
+        "y": 586
+      },
+      "ball_speed_px_per_frame": 7.24,
+      "ball_direction": {
+        "vx": -7.23,
+        "vy": 0.38
+      }
+    },
+    {
+      "frame": 973,
+      "timestamp_sec": 32.433,
+      "shot_type": "backhand",
+      "confidence": 0.72,
+      "player": 1,
+      "ball_position": {
+        "x": 489,
+        "y": 591
+      },
+      "ball_speed_px_per_frame": 49.17,
+      "ball_direction": {
+        "vx": -47.21,
+        "vy": 13.71
+      }
+    },
+    {
+      "frame": 992,
+      "timestamp_sec": 33.067,
+      "shot_type": "backhand",
+      "confidence": 0.58,
+      "player": 1,
+      "ball_position": {
+        "x": 452,
+        "y": 627
+      },
+      "ball_speed_px_per_frame": 311.51,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": 2.5
+      }
+    },
+    {
+      "frame": 1010,
+      "timestamp_sec": 33.667,
+      "shot_type": "forehand",
+      "confidence": 0.4,
+      "player": 1,
+      "ball_position": {
+        "x": 475,
+        "y": 666
+      },
+      "ball_speed_px_per_frame": 613.35,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": 3.1
+      }
+    },
+    {
+      "frame": 1028,
+      "timestamp_sec": 34.267,
+      "shot_type": "forehand",
+      "confidence": 0.72,
+      "player": 2,
+      "ball_position": {
+        "x": 1233,
+        "y": 410
+      },
+      "ball_speed_px_per_frame": 56.9,
+      "ball_direction": {
+        "vx": 53.86,
+        "vy": -18.36
+      }
+    },
+    {
+      "frame": 1049,
+      "timestamp_sec": 34.967,
+      "shot_type": "forehand",
+      "confidence": 0.72,
+      "player": 2,
+      "ball_position": {
+        "x": 1257,
+        "y": 431
+      },
+      "ball_speed_px_per_frame": 60.74,
+      "ball_direction": {
+        "vx": 57.79,
+        "vy": -18.71
+      }
+    },
+    {
+      "frame": 1067,
+      "timestamp_sec": 35.567,
+      "shot_type": "backhand",
+      "confidence": 0.58,
+      "player": 1,
+      "ball_position": {
+        "x": 329,
+        "y": 673
+      },
+      "ball_speed_px_per_frame": 786.1,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": -1.86
+      }
+    },
+    {
+      "frame": 1094,
+      "timestamp_sec": 36.467,
+      "shot_type": "backhand",
+      "confidence": 0.58,
+      "player": 1,
+      "ball_position": {
+        "x": 260,
+        "y": 679
+      },
+      "ball_speed_px_per_frame": 93.52,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": 0.0
+      }
+    },
+    {
+      "frame": 1114,
+      "timestamp_sec": 37.133,
+      "shot_type": "forehand",
+      "confidence": 0.58,
+      "player": 1,
+      "ball_position": {
+        "x": null,
+        "y": null
+      },
+      "ball_speed_px_per_frame": 97.49,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": 0.0
+      }
+    },
+    {
+      "frame": 1137,
+      "timestamp_sec": 37.9,
+      "shot_type": "forehand",
+      "confidence": 0.58,
+      "player": 1,
+      "ball_position": {
+        "x": null,
+        "y": null
+      },
+      "ball_speed_px_per_frame": 122.97,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": 0.0
+      }
+    },
+    {
+      "frame": 1155,
+      "timestamp_sec": 38.5,
+      "shot_type": "backhand",
+      "confidence": 0.58,
+      "player": 2,
+      "ball_position": {
+        "x": 240,
+        "y": 728
+      },
+      "ball_speed_px_per_frame": 810.14,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": -3.5
+      }
+    },
+    {
+      "frame": 1202,
+      "timestamp_sec": 40.067,
+      "shot_type": "forehand",
+      "confidence": 0.58,
+      "player": 2,
+      "ball_position": {
+        "x": null,
+        "y": null
+      },
+      "ball_speed_px_per_frame": 404.61,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": 0.0
+      }
+    },
+    {
+      "frame": 1250,
+      "timestamp_sec": 41.667,
+      "shot_type": "forehand",
+      "confidence": 0.58,
+      "player": 2,
+      "ball_position": {
+        "x": null,
+        "y": null
+      },
+      "ball_speed_px_per_frame": 402.02,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": 0.0
+      }
+    },
+    {
+      "frame": 1268,
+      "timestamp_sec": 42.267,
+      "shot_type": "forehand",
+      "confidence": 0.58,
+      "player": 2,
+      "ball_position": {
+        "x": null,
+        "y": null
+      },
+      "ball_speed_px_per_frame": 384.13,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": 0.0
+      }
+    },
+    {
+      "frame": 1288,
+      "timestamp_sec": 42.933,
+      "shot_type": "forehand",
+      "confidence": 0.58,
+      "player": 2,
+      "ball_position": {
+        "x": null,
+        "y": null
+      },
+      "ball_speed_px_per_frame": 8.25,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": 0.0
+      }
+    },
+    {
+      "frame": 1306,
+      "timestamp_sec": 43.533,
+      "shot_type": "forehand",
+      "confidence": 0.58,
+      "player": 1,
+      "ball_position": {
+        "x": null,
+        "y": null
+      },
+      "ball_speed_px_per_frame": 11.51,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": 0.0
+      }
+    },
+    {
+      "frame": 1334,
+      "timestamp_sec": 44.467,
+      "shot_type": "backhand",
+      "confidence": 0.58,
+      "player": 1,
+      "ball_position": {
+        "x": 393,
+        "y": 591
+      },
+      "ball_speed_px_per_frame": 302.22,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": 0.0
+      }
+    },
+    {
+      "frame": 1355,
+      "timestamp_sec": 45.167,
+      "shot_type": "forehand",
+      "confidence": 0.58,
+      "player": 1,
+      "ball_position": {
+        "x": 445,
+        "y": 606
+      },
+      "ball_speed_px_per_frame": 296.68,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": 1.22
+      }
+    },
+    {
+      "frame": 1374,
+      "timestamp_sec": 45.8,
+      "shot_type": "forehand",
+      "confidence": 0.58,
+      "player": 1,
+      "ball_position": {
+        "x": 425,
+        "y": 594
+      },
+      "ball_speed_px_per_frame": 607.06,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": -0.14
+      }
+    },
+    {
+      "frame": 1398,
+      "timestamp_sec": 46.6,
+      "shot_type": "backhand",
+      "confidence": 0.58,
+      "player": 1,
+      "ball_position": {
+        "x": 399,
+        "y": 631
+      },
+      "ball_speed_px_per_frame": 340.79,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": 2.0
+      }
+    },
+    {
+      "frame": 1416,
+      "timestamp_sec": 47.2,
+      "shot_type": "forehand",
+      "confidence": 0.58,
+      "player": 2,
+      "ball_position": {
+        "x": null,
+        "y": null
+      },
+      "ball_speed_px_per_frame": 306.85,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": 0.0
+      }
+    },
+    {
+      "frame": 1436,
+      "timestamp_sec": 47.867,
+      "shot_type": "forehand",
+      "confidence": 0.58,
+      "player": 2,
+      "ball_position": {
+        "x": null,
+        "y": null
+      },
+      "ball_speed_px_per_frame": 322.32,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": 0.0
+      }
+    },
+    {
+      "frame": 1466,
+      "timestamp_sec": 48.867,
+      "shot_type": "forehand",
+      "confidence": 0.58,
+      "player": 2,
+      "ball_position": {
+        "x": null,
+        "y": null
+      },
+      "ball_speed_px_per_frame": 342.83,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": 0.0
+      }
+    },
+    {
+      "frame": 1487,
+      "timestamp_sec": 49.567,
+      "shot_type": "backhand",
+      "confidence": 0.58,
+      "player": 2,
+      "ball_position": {
+        "x": 486,
+        "y": 740
+      },
+      "ball_speed_px_per_frame": 348.97,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": -3.0
+      }
+    },
+    {
+      "frame": 1511,
+      "timestamp_sec": 50.367,
+      "shot_type": "forehand",
+      "confidence": 0.58,
+      "player": 2,
+      "ball_position": {
+        "x": null,
+        "y": null
+      },
+      "ball_speed_px_per_frame": 15.82,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": 0.0
+      }
+    },
+    {
+      "frame": 1532,
+      "timestamp_sec": 51.067,
+      "shot_type": "forehand",
+      "confidence": 0.58,
+      "player": 2,
+      "ball_position": {
+        "x": null,
+        "y": null
+      },
+      "ball_speed_px_per_frame": 9.21,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": 0.0
+      }
+    },
+    {
+      "frame": 1553,
+      "timestamp_sec": 51.767,
+      "shot_type": "forehand",
+      "confidence": 0.58,
+      "player": 1,
+      "ball_position": {
+        "x": null,
+        "y": null
+      },
+      "ball_speed_px_per_frame": 360.82,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": 0.0
+      }
+    },
+    {
+      "frame": 1584,
+      "timestamp_sec": 52.8,
+      "shot_type": "backhand",
+      "confidence": 0.58,
+      "player": 2,
+      "ball_position": {
+        "x": 337,
+        "y": 720
+      },
+      "ball_speed_px_per_frame": 450.11,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": 0.14
+      }
+    },
+    {
+      "frame": 1602,
+      "timestamp_sec": 53.4,
+      "shot_type": "backhand",
+      "confidence": 0.58,
+      "player": 1,
+      "ball_position": {
+        "x": 307,
+        "y": 696
+      },
+      "ball_speed_px_per_frame": 381.17,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": -2.36
+      }
+    },
+    {
+      "frame": 1620,
+      "timestamp_sec": 54.0,
+      "shot_type": "backhand",
+      "confidence": 0.58,
+      "player": 2,
+      "ball_position": {
+        "x": 326,
+        "y": 681
+      },
+      "ball_speed_px_per_frame": 435.98,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": -1.31
+      }
+    },
+    {
+      "frame": 1645,
+      "timestamp_sec": 54.833,
+      "shot_type": "forehand",
+      "confidence": 0.58,
+      "player": 1,
+      "ball_position": {
+        "x": null,
+        "y": null
+      },
+      "ball_speed_px_per_frame": 303.61,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": 0.0
+      }
+    },
+    {
+      "frame": 1663,
+      "timestamp_sec": 55.433,
+      "shot_type": "backhand",
+      "confidence": 0.58,
+      "player": 1,
+      "ball_position": {
+        "x": 442,
+        "y": 654
+      },
+      "ball_speed_px_per_frame": 373.18,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": 0.33
+      }
+    },
+    {
+      "frame": 1684,
+      "timestamp_sec": 56.133,
+      "shot_type": "forehand",
+      "confidence": 0.58,
+      "player": 1,
+      "ball_position": {
+        "x": 412,
+        "y": 654
+      },
+      "ball_speed_px_per_frame": 79.53,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": 0.5
+      }
+    },
+    {
+      "frame": 1704,
+      "timestamp_sec": 56.8,
+      "shot_type": "forehand",
+      "confidence": 0.58,
+      "player": 1,
+      "ball_position": {
+        "x": 408,
+        "y": 649
+      },
+      "ball_speed_px_per_frame": 480.75,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": -1.0
+      }
+    },
+    {
+      "frame": 1731,
+      "timestamp_sec": 57.7,
+      "shot_type": "forehand",
+      "confidence": 0.58,
+      "player": 1,
+      "ball_position": {
+        "x": 398,
+        "y": 638
+      },
+      "ball_speed_px_per_frame": 321.81,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": -0.33
+      }
+    },
+    {
+      "frame": 1749,
+      "timestamp_sec": 58.3,
+      "shot_type": "backhand",
+      "confidence": 0.58,
+      "player": 1,
+      "ball_position": {
+        "x": 397,
+        "y": 621
+      },
+      "ball_speed_px_per_frame": 306.26,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": -0.93
+      }
+    },
+    {
+      "frame": 1774,
+      "timestamp_sec": 59.133,
+      "shot_type": "backhand",
+      "confidence": 0.58,
+      "player": 1,
+      "ball_position": {
+        "x": 381,
+        "y": 652
+      },
+      "ball_speed_px_per_frame": 94.51,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": 2.93
+      }
+    },
+    {
+      "frame": 1794,
+      "timestamp_sec": 59.8,
+      "shot_type": "backhand",
+      "confidence": 0.58,
+      "player": 2,
+      "ball_position": {
+        "x": 399,
+        "y": 722
+      },
+      "ball_speed_px_per_frame": 340.67,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": 4.25
+      }
+    },
+    {
+      "frame": 1814,
+      "timestamp_sec": 60.467,
+      "shot_type": "backhand",
+      "confidence": 0.72,
+      "player": 1,
+      "ball_position": {
+        "x": 345,
+        "y": 649
+      },
+      "ball_speed_px_per_frame": 8.98,
+      "ball_direction": {
+        "vx": -4.67,
+        "vy": -7.67
+      }
+    },
+    {
+      "frame": 1834,
+      "timestamp_sec": 61.133,
+      "shot_type": "backhand",
+      "confidence": 0.58,
+      "player": 2,
+      "ball_position": {
+        "x": 348,
+        "y": 602
+      },
+      "ball_speed_px_per_frame": 322.54,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": -2.08
+      }
+    },
+    {
+      "frame": 1852,
+      "timestamp_sec": 61.733,
+      "shot_type": "backhand",
+      "confidence": 0.58,
+      "player": 2,
+      "ball_position": {
+        "x": 424,
+        "y": 528
+      },
+      "ball_speed_px_per_frame": 41.94,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": -5.0
+      }
+    },
+    {
+      "frame": 1874,
+      "timestamp_sec": 62.467,
+      "shot_type": "forehand",
+      "confidence": 0.72,
+      "player": 1,
+      "ball_position": {
+        "x": 520,
+        "y": 479
+      },
+      "ball_speed_px_per_frame": 3.93,
+      "ball_direction": {
+        "vx": 3.71,
+        "vy": -1.29
+      }
+    },
+    {
+      "frame": 1899,
+      "timestamp_sec": 63.3,
+      "shot_type": "backhand",
+      "confidence": 0.58,
+      "player": 2,
+      "ball_position": {
+        "x": 412,
+        "y": 457
+      },
+      "ball_speed_px_per_frame": 58.89,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": -1.8
+      }
+    },
+    {
+      "frame": 1919,
+      "timestamp_sec": 63.967,
+      "shot_type": "forehand",
+      "confidence": 0.58,
+      "player": 1,
+      "ball_position": {
+        "x": null,
+        "y": null
+      },
+      "ball_speed_px_per_frame": 359.36,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": 0.0
+      }
+    },
+    {
+      "frame": 1937,
+      "timestamp_sec": 64.567,
+      "shot_type": "forehand",
+      "confidence": 0.58,
+      "player": 1,
+      "ball_position": {
+        "x": null,
+        "y": null
+      },
+      "ball_speed_px_per_frame": 111.85,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": 0.0
+      }
+    },
+    {
+      "frame": 1955,
+      "timestamp_sec": 65.167,
+      "shot_type": "forehand",
+      "confidence": 0.58,
+      "player": 1,
+      "ball_position": {
+        "x": null,
+        "y": null
+      },
+      "ball_speed_px_per_frame": 107.26,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": 0.0
+      }
+    },
+    {
+      "frame": 1977,
+      "timestamp_sec": 65.9,
+      "shot_type": "forehand",
+      "confidence": 0.58,
+      "player": 1,
+      "ball_position": {
+        "x": 883,
+        "y": 676
+      },
+      "ball_speed_px_per_frame": 125.87,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": 0.55
+      }
+    },
+    {
+      "frame": 1995,
+      "timestamp_sec": 66.5,
+      "shot_type": "backhand",
+      "confidence": 0.72,
+      "player": 1,
+      "ball_position": {
+        "x": 680,
+        "y": 402
+      },
+      "ball_speed_px_per_frame": 19.11,
+      "ball_direction": {
+        "vx": -17.29,
+        "vy": -8.14
+      }
+    },
+    {
+      "frame": 2013,
+      "timestamp_sec": 67.1,
+      "shot_type": "forehand",
+      "confidence": 0.72,
+      "player": 1,
+      "ball_position": {
+        "x": 581,
+        "y": 467
+      },
+      "ball_speed_px_per_frame": 58.75,
+      "ball_direction": {
+        "vx": -52.86,
+        "vy": -25.64
+      }
+    },
+    {
+      "frame": 2031,
+      "timestamp_sec": 67.7,
+      "shot_type": "backhand",
+      "confidence": 0.72,
+      "player": 1,
+      "ball_position": {
+        "x": 461,
+        "y": 543
+      },
+      "ball_speed_px_per_frame": 9.18,
+      "ball_direction": {
+        "vx": -7.75,
+        "vy": 4.92
+      }
+    },
+    {
+      "frame": 2049,
+      "timestamp_sec": 68.3,
+      "shot_type": "backhand",
+      "confidence": 0.72,
+      "player": 1,
+      "ball_position": {
+        "x": 365,
+        "y": 628
+      },
+      "ball_speed_px_per_frame": 11.68,
+      "ball_direction": {
+        "vx": -9.0,
+        "vy": 7.44
+      }
+    },
+    {
+      "frame": 2069,
+      "timestamp_sec": 68.967,
+      "shot_type": "backhand",
+      "confidence": 0.58,
+      "player": 2,
+      "ball_position": {
+        "x": 284,
+        "y": 678
+      },
+      "ball_speed_px_per_frame": 695.88,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": 4.0
+      }
+    },
+    {
+      "frame": 2088,
+      "timestamp_sec": 69.6,
+      "shot_type": "backhand",
+      "confidence": 0.58,
+      "player": 2,
+      "ball_position": {
+        "x": 208,
+        "y": 751
+      },
+      "ball_speed_px_per_frame": 405.17,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": 0.8
+      }
+    },
+    {
+      "frame": 2128,
+      "timestamp_sec": 70.933,
+      "shot_type": "forehand",
+      "confidence": 0.58,
+      "player": 1,
+      "ball_position": {
+        "x": null,
+        "y": null
+      },
+      "ball_speed_px_per_frame": 138.41,
+      "ball_direction": {
+        "vx": 0.0,
+        "vy": 0.0
+      }
+    }
+  ]
+}
